@@ -1,0 +1,17 @@
+.light {
+  background-color: white;
+  color: black;
+  height: 100vh;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+  height: 100vh;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 20px;
+  cursor: pointer;
+}

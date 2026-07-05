@@ -1,0 +1,19 @@
+.clock-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  text-align: center;
+  background: #1e1e2f;
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.clock-container h1 {
+  margin-bottom: 20px;
+}
+
+.clock-container h2 {
+  font-size: 45px;
+  letter-spacing: 3px;
+}

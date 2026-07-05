@@ -1,0 +1,58 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main Container */
+.container {
+    width: 600px;
+    margin: 50px auto;
+}
+
+/* Heading */
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Accordion Item */
+.accordion-item {
+    background: white;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Question */
+.accordion-question {
+    padding: 18px 20px;
+    background: royalblue;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.accordion-question:hover {
+    background: #1d4ed8;
+}
+
+/* Answer */
+.accordion-answer {
+    padding: 18px 20px;
+    background: white;
+    color: #444;
+    line-height: 1.6;
+    border-top: 1px solid #ddd;
+}
